@@ -1,0 +1,94 @@
+[2026-05-23 13:56:49] [INFO] ==========================================
+[2026-05-23 13:56:49] [INFO] Mulai eksekusi script aggregate-stats.php
+[2026-05-23 14:00:52] [INFO] ==========================================
+[2026-05-23 14:00:52] [INFO] Mulai eksekusi script aggregate-stats.php
+[2026-05-23 14:18:13] [INFO] ==========================================
+[2026-05-23 14:18:13] [INFO] Mulai eksekusi script aggregate-stats.php
+[2026-05-23 14:18:13] [INFO] Tanggal didapatkan dari Default Harian (-1 day): 2026-05-22
+[2026-05-23 14:18:13] [INFO] Menghubungkan ke database dan mulai menghitung data...
+[2026-05-23 14:23:21] [INFO] ==========================================
+[2026-05-23 14:23:21] [INFO] Mulai eksekusi script aggregate-stats.php
+[2026-05-23 14:23:21] [INFO] Tanggal didapatkan dari Default Harian (-1 day): 2026-05-22
+[2026-05-23 14:23:21] [INFO] Menghubungkan ke database dan mulai menghitung data...
+[2026-05-23 14:23:21] [ERROR] Terjadi Error pada sistem: Call to a member function prepare() on null
+[2026-05-23 14:32:39] [INFO] ==========================================
+[2026-05-23 14:32:39] [INFO] Mulai eksekusi script aggregate-stats.php
+[2026-05-23 14:32:39] [INFO] Tanggal didapatkan dari Default Harian (-1 day): 2026-05-22
+[2026-05-23 14:32:39] [INFO] Menghubungkan ke database dan mulai menghitung data...
+[2026-05-23 14:32:39] [INFO] Berhasil menghitung PST. Total: 0
+[2026-05-23 14:32:39] [INFO] Berhasil menghitung PPID. Total: 0
+[2026-05-23 14:32:39] [SUCCESS] Sukses memperbarui tbl_statistik_harian untuk tanggal 2026-05-22.
+[2026-05-23 14:32:39] [INFO] Eksekusi script selesai.
+[2026-05-23 14:32:39] [INFO] ==========================================
+[2026-05-23 21:44:21] [INFO] ==========================================
+[2026-05-23 21:44:21] [INFO] Mulai eksekusi script aggregate-stats.php
+[2026-05-23 21:44:21] [INFO] Tanggal didapatkan dari Default Harian (-1 day): 2026-05-22
+[2026-05-23 21:44:21] [INFO] Menghubungkan ke database dan mulai menghitung data...
+[2026-05-23 21:44:21] [INFO] Berhasil menghitung PST. Total: 0
+[2026-05-23 21:44:21] [INFO] Berhasil menghitung PPID. Total: 0
+[2026-05-23 21:44:21] [SUCCESS] Sukses memperbarui tbl_statistik_harian untuk tanggal 2026-05-22.
+[2026-05-23 21:44:21] [INFO] Eksekusi script selesai.
+[2026-05-23 21:44:21] [INFO] ==========================================
+[2026-05-25 07:26:07] [INFO] ==========================================
+[2026-05-25 07:26:07] [INFO] Mulai eksekusi script aggregate-stats.php
+[2026-05-25 07:26:07] [INFO] Tanggal didapatkan dari Default Harian (-1 day): 2026-05-24
+[2026-05-25 07:26:07] [INFO] Menghubungkan ke database dan mulai menghitung data...
+[2026-05-25 07:26:07] [INFO] Berhasil menghitung PST. Total: 0
+[2026-05-25 07:26:07] [INFO] Berhasil menghitung PPID. Total: 0
+[2026-05-25 07:26:07] [SUCCESS] Sukses memperbarui tbl_statistik_harian untuk tanggal 2026-05-24.
+[2026-05-25 07:26:07] [INFO] Eksekusi script selesai.
+[2026-05-25 07:26:07] [INFO] ==========================================
+[2026-05-25 07:37:33] [INFO] ==========================================
+[2026-05-25 07:37:33] [INFO] Mulai eksekusi script aggregate-stats.php
+[2026-05-25 07:37:33] [INFO] Tanggal didapatkan dari GET Browser: 2026-05-23
+[2026-05-25 07:37:33] [INFO] Menghubungkan ke database dan mulai menghitung data...
+[2026-05-25 07:37:33] [INFO] Berhasil menghitung PST. Total: 12
+[2026-05-25 07:37:33] [INFO] Berhasil menghitung PPID. Total: 15
+[2026-05-25 07:37:33] [SUCCESS] Sukses memperbarui tbl_statistik_harian untuk tanggal 2026-05-23.
+[2026-05-25 07:37:33] [INFO] Eksekusi script selesai.
+[2026-05-25 07:37:33] [INFO] ==========================================
+[2026-05-25 09:53:45] [INFO] ==========================================
+[2026-05-25 09:53:45] [INFO] Mulai eksekusi script aggregate-stats.php
+[2026-05-25 09:53:46] [INFO] Tanggal didapatkan dari Default Harian (-1 day): 2026-05-25
+[2026-05-25 09:53:46] [INFO] Menghubungkan ke database dan mulai menghitung data...
+[2026-05-25 09:53:46] [INFO] Berhasil menghitung PST. Total: 8
+[2026-05-25 09:53:46] [INFO] Berhasil menghitung PPID. Total: 8
+[2026-05-25 09:53:46] [SUCCESS] Sukses memperbarui tbl_statistik_harian untuk tanggal 2026-05-25.
+[2026-05-25 09:53:46] [INFO] Eksekusi script selesai.
+[2026-05-25 09:53:46] [INFO] ==========================================
+[2026-05-25 15:45:05] [INFO] ==========================================
+[2026-05-25 15:45:05] [INFO] Mulai eksekusi script aggregate-stats.php
+[2026-05-25 15:45:05] [INFO] Tanggal didapatkan dari Default Harian (-1 day): 2026-05-25
+[2026-05-25 15:45:05] [INFO] Menghubungkan ke database dan mulai menghitung data...
+[2026-05-25 15:45:05] [INFO] Berhasil menghitung PST. Total: 9
+[2026-05-25 15:45:05] [INFO] Berhasil menghitung PPID. Total: 9
+[2026-05-25 15:45:06] [SUCCESS] Sukses memperbarui tbl_statistik_harian untuk tanggal 2026-05-25.
+[2026-05-25 15:45:06] [INFO] Eksekusi script selesai.
+[2026-05-25 15:45:06] [INFO] ==========================================
+[2026-05-26 15:45:13] [INFO] ==========================================
+[2026-05-26 15:45:13] [INFO] Mulai eksekusi script aggregate-stats.php
+[2026-05-26 15:45:13] [INFO] Tanggal didapatkan dari Default Harian (-1 day): 2026-05-26
+[2026-05-26 15:45:13] [INFO] Menghubungkan ke database dan mulai menghitung data...
+[2026-05-26 15:45:13] [INFO] Berhasil menghitung PST. Total: 7
+[2026-05-26 15:45:13] [INFO] Berhasil menghitung PPID. Total: 9
+[2026-05-26 15:45:13] [SUCCESS] Sukses memperbarui tbl_statistik_harian untuk tanggal 2026-05-26.
+[2026-05-26 15:45:13] [INFO] Eksekusi script selesai.
+[2026-05-26 15:45:13] [INFO] ==========================================
+[2026-05-27 15:45:07] [INFO] ==========================================
+[2026-05-27 15:45:07] [INFO] Mulai eksekusi script aggregate-stats.php
+[2026-05-27 15:45:07] [INFO] Tanggal didapatkan dari Default Harian (-1 day): 2026-05-27
+[2026-05-27 15:45:07] [INFO] Menghubungkan ke database dan mulai menghitung data...
+[2026-05-27 15:45:07] [INFO] Berhasil menghitung PST. Total: 0
+[2026-05-27 15:45:07] [INFO] Berhasil menghitung PPID. Total: 0
+[2026-05-27 15:45:07] [SUCCESS] Sukses memperbarui tbl_statistik_harian untuk tanggal 2026-05-27.
+[2026-05-27 15:45:07] [INFO] Eksekusi script selesai.
+[2026-05-27 15:45:07] [INFO] ==========================================
+[2026-05-28 15:45:05] [INFO] ==========================================
+[2026-05-28 15:45:05] [INFO] Mulai eksekusi script aggregate-stats.php
+[2026-05-28 15:45:05] [INFO] Tanggal didapatkan dari Default Harian (-1 day): 2026-05-28
+[2026-05-28 15:45:05] [INFO] Menghubungkan ke database dan mulai menghitung data...
+[2026-05-28 15:45:05] [INFO] Berhasil menghitung PST. Total: 0
+[2026-05-28 15:45:05] [INFO] Berhasil menghitung PPID. Total: 0
+[2026-05-28 15:45:05] [SUCCESS] Sukses memperbarui tbl_statistik_harian untuk tanggal 2026-05-28.
+[2026-05-28 15:45:05] [INFO] Eksekusi script selesai.
+[2026-05-28 15:45:05] [INFO] ==========================================
